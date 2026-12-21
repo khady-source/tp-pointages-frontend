@@ -33,14 +33,7 @@ export default function Connexion() {
   return (
     <div className="page-connexion">
       <div className="connexion-visuel">
-        <ClipboardCheck size={48} />
         <h1>Gestion des pointages</h1>
-        <p>Planning des cours, pointage des professeurs et facturation mensuelle, au même endroit.</p>
-        <ul>
-          <li>Pointage de 30 min avant à 30 min après le début du cours</li>
-          <li>Suivi des présences en temps réel</li>
-          <li>Factures calculées automatiquement</li>
-        </ul>
       </div>
 
       <div className="connexion-formulaire">
